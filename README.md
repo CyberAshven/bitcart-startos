@@ -91,6 +91,6 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 ## Copyright and License
 
-Copyright (C) 2019 MrNaif2018
+The StartOS package in this repository is licensed under the MIT + NO CLAUDE License (MITNC-1.0): see [LICENSE](LICENSE). Code given before 2026-12-20 stays available under the MIT License in [NOTICE](NOTICE).
 
-Licensed under the [MIT license](LICENSE)
+The Bitcart description above comes from Bitcart's README: Copyright (C) 2019 MrNaif2018, licensed under the [MIT license](https://github.com/bitcart/bitcart/blob/master/LICENSE).
